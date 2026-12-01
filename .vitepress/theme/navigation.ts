@@ -80,6 +80,7 @@ export const games: Game[] = [
     tagline: 'The classic 90s snake, back for another round.',
     homeHref: '/classic-90s-snake-game/index.html',
     trailerVideoId: 'yqsold2lR20',
+    downloads: { googlePlay: 'https://play.google.com/store/apps/details?id=com.ki5an.classic90ssnake&hl=en' },
     links: readLinks(navigationFiles, '/classic-90s-snake-game/navigations.md') ?? [],
     footerLinks: readLinks(footerFiles, '/classic-90s-snake-game/footer.md'),
   },

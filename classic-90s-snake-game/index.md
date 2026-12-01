@@ -27,6 +27,16 @@ As you play, earn points and unlock new screen themes and device colors. Your se
 
 Play each game type on Easy, Normal, Hard or Very hard. Harder levels earn more points for the same score, and so do Walls and Blocks.
 
+## Credits
+
+### Classic Snake Inspiration
+
+Our game is inspired by the classic Snake gameplay popularized by Nokia phones.
+
+Special credit to Taneli Armanto, who created the original Nokia Snake for the Nokia 6110 in 1997.
+
+This is an independent game developed by Dev Kixan and is not affiliated with or endorsed by Nokia or HMD Global.
+
 ## Need help?
 
 Visit the [contact page](contact.html) to get in touch, or read our [privacy policy](privacy-policy.html) and [terms of use](terms-of-use.html).
