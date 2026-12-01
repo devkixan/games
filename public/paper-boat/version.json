@@ -1,0 +1,9 @@
+{
+  "android": "1.0.0",
+  "ios": "1.0.0",
+  "message": {
+    "heading": "Update available",
+    "toast": "A new version is available. Update now!",
+    "description": "A new version of Paper Boat: River Rush is available. Update to the latest version to keep playing with the latest improvements."
+  }
+}
