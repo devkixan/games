@@ -6,7 +6,7 @@ title: Terms of use | Classic 90s Snake Game
 
 <div class="prose">
 
-**Last revised:** November 21, 2026
+**Last revised:** December 1, 2026
 
 ## About these terms
 
@@ -26,7 +26,7 @@ Settings, local high scores, points and unlocked cosmetic items are saved locall
 
 Rank Mode is optional in supported iOS and Android versions and requires an internet connection, a configured leaderboard and sign-in to Apple Game Center or Google Play Games. Using these services is also subject to the platform provider’s applicable terms and account requirements. Rank Mode is not available in the browser version.
 
-Starting **New Game** from Rank Mode starts a fresh Classic / Normal run with predator off and no revives. The game submits the score when that run ends in game over or a win. Continuing or retrying keeps the run’s ranked or local choice; **New game** in the main menu starts local play. Existing local high scores and scores earned in local runs are not uploaded.
+Starting **New Game** from Rank Mode starts a fresh Classic / Normal run with no revives. The game submits the score when that run ends in game over or a win. Continuing or retrying keeps the run’s ranked or local choice; **New game** in the main menu starts local play. Existing local high scores and scores earned in local runs are not uploaded.
 
 Apple and Google maintain separate rankings using submitted best scores. Submission and leaderboard availability depend on the platform service and connectivity. The game reports submission failures and saves local records, but does not keep a persistent upload queue or automatically retry failed submissions. We cannot guarantee that a score will be accepted, displayed or preserved by the platform service.
 
