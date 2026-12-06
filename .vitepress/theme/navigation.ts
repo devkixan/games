@@ -2,6 +2,7 @@ import type { IconifyIcon } from '@iconify/vue'
 import blockStackLogo from './assets/block-stack-logo-light.svg'
 import snakeLogo from './assets/snake-logo-light.svg'
 import paperBoatLogo from './assets/paper-boat-logo-light.svg'
+import { catalog, studio } from '../catalog'
 
 export interface NavLink {
   label: string
@@ -50,52 +51,26 @@ function readLinks(files: Record<string, string>, path: string): NavLink[] | und
   })
 }
 
-/** Studio-wide links, shown on the home page and in every footer. */
-export const studio = {
-  name: 'Kixan',
-  logo: '/kixan-logo.svg',
-  username: '@devKixan',
-  youtube: 'https://www.youtube.com/@devKixan',
+export { studio }
+
+const logos: Record<string, string> = {
+  'paper-boat': paperBoatLogo,
+  'classic-90s-snake-game': snakeLogo,
+  'blockstack-skybound': blockStackLogo,
 }
 
-export const games: Game[] = [
-  {
-    name: 'Paper Boat: River Rush',
-    prefix: '/paper-boat/',
-    accentColor: '#79aee0',
-    titleColor: '#4f86b8',
-    logo: paperBoatLogo,
-    tagline: 'A little paper boat. An endless river. How far will you go?',
-    homeHref: '/paper-boat/index.html',
-    heroImage: '/paper-boat/blog/getting-started.png',
-    links: readLinks(navigationFiles, '/paper-boat/navigations.md') ?? [],
-    footerLinks: readLinks(footerFiles, '/paper-boat/footer.md'),
-  },
-  {
-    name: 'Classic 90s Snake Game',
-    prefix: '/classic-90s-snake-game/',
-    accentColor: '#8fa866',
-    titleColor: '#5f7d3a',
-    logo: snakeLogo,
-    tagline: 'The classic 90s snake, back for another round.',
-    homeHref: '/classic-90s-snake-game/index.html',
-    trailerVideoId: 'yqsold2lR20',
-    downloads: { googlePlay: 'https://play.google.com/store/apps/details?id=com.ki5an.classic90ssnake&hl=en' },
-    links: readLinks(navigationFiles, '/classic-90s-snake-game/navigations.md') ?? [],
-    footerLinks: readLinks(footerFiles, '/classic-90s-snake-game/footer.md'),
-  },
-  {
-    name: 'Block Stack: Skybound',
-    prefix: '/blockstack-skybound/',
-    accentColor: '#d9825e',
-    titleColor: '#91340f',
-    logo: blockStackLogo,
-    tagline: 'One tap. One block. Build your tower skyward.',
-    homeHref: '/blockstack-skybound/index.html',
-    trailerVideoId: '3Fbx3F3CrbI',
-    downloads: { googlePlay: 'https://play.google.com/store/apps/details?id=blockstack.skybound&hl=en' },
-    links: readLinks(navigationFiles, '/blockstack-skybound/navigations.md') ?? [],
-    footerLinks: readLinks(footerFiles, '/blockstack-skybound/footer.md'),
-  },
-]
-
+export const games: Game[] = catalog.map((game) => ({
+  name: game.name,
+  prefix: game.prefix,
+  accentColor: game.accentColor,
+  titleColor: game.titleColor,
+  logo: logos[game.id],
+  tagline: game.tagline,
+  homeHref: `${game.prefix}index.html`,
+  heroImage: game.heroImage,
+  trailerVideoId: game.trailerVideoId,
+  trailerAspectRatio: game.trailerAspectRatio,
+  downloads: { appStore: game.ios?.storeUrl, googlePlay: game.android?.storeUrl },
+  links: readLinks(navigationFiles, `${game.prefix}navigations.md`) ?? [],
+  footerLinks: readLinks(footerFiles, `${game.prefix}footer.md`),
+}))

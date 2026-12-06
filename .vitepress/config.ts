@@ -1,9 +1,26 @@
 import { defineConfig } from 'vitepress'
 import tailwindcss from '@tailwindcss/vite'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import type { Plugin } from 'vite'
+import { gamesApi } from './catalog'
 
 // Full production root, including any deployment-specific base path.
 const siteUrl = `${(process.env.SITE_URL || 'https://devkixan.com/').replace(/\/+$/, '')}/`
 const absoluteUrl = (path: string) => new URL(path.replace(/^\//, ''), siteUrl).href
+const gamesJson = () => `${JSON.stringify(gamesApi(absoluteUrl), null, 2)}\n`
+
+// Serves /api/games.json in `vitepress dev`; the build writes it in buildEnd.
+const gamesApiDev: Plugin = {
+  name: 'games-api-dev',
+  configureServer(server) {
+    server.middlewares.use((req, res, next) => {
+      if (!req.url?.split('?')[0].endsWith('/api/games.json')) return next()
+      res.setHeader('Content-Type', 'application/json')
+      res.end(gamesJson())
+    })
+  },
+}
 
 export default defineConfig({
   lang: 'en',
@@ -80,5 +97,10 @@ export default defineConfig({
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&display=swap' }],
   ],
-  vite: { plugins: [tailwindcss()] },
+  async buildEnd(siteConfig) {
+    const dir = join(siteConfig.outDir, 'api')
+    await mkdir(dir, { recursive: true })
+    await writeFile(join(dir, 'games.json'), gamesJson())
+  },
+  vite: { plugins: [tailwindcss(), gamesApiDev] },
 })
