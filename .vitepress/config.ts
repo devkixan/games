@@ -6,7 +6,9 @@ import type { Plugin } from 'vite'
 import { gamesApi } from './catalog'
 
 // Full production root, including any deployment-specific base path.
-const siteUrl = `${(process.env.SITE_URL || 'https://devkixan.com/').replace(/\/+$/, '')}/`
+// GitHub Pages reports its base URL as http://, but the site is served over
+// HTTPS; the games API's icon URLs must be HTTPS for the games to load them.
+const siteUrl = `${(process.env.SITE_URL || 'https://devkixan.com/').replace(/^http:\/\//, 'https://').replace(/\/+$/, '')}/`
 const absoluteUrl = (path: string) => new URL(path.replace(/^\//, ''), siteUrl).href
 const gamesJson = () => `${JSON.stringify(gamesApi(absoluteUrl), null, 2)}\n`
 
