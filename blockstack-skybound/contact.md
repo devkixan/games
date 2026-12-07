@@ -1,15 +1,20 @@
 ---
 pageTitle: Contact us
-description: Get in touch about Block Stack Skybound.
-title: Contact us | Block Stack Skybound
+description: "Get in touch about Block Stack: Skybound."
+title: "Contact us | Block Stack: Skybound"
+hidePageIntro: true
 ---
 
-<div class="prose">
+<div class="contact-page">
 
-> **Draft, not for publication.** The support contact details below have not yet been confirmed.
+<section class="contact-card" aria-labelledby="support-heading">
+  <h2 id="support-heading">Email support</h2>
+  <a class="contact-email" href="mailto:support.devkixan@gmail.com">support.devkixan@gmail.com <span aria-hidden="true">↗</span></a>
+</section>
 
-For questions, feedback, or support with Block Stack Skybound, contact **[SUPPORT EMAIL OR SUPPORT URL]**.
-
-For privacy requests, contact **[PRIVACY CONTACT AND URL]**. The operator's name and postal address are **[LEGAL OPERATOR NAME AND ADDRESS]**.
+<section class="contact-form-section" aria-label="Contact form">
+  <p class="contact-form-fallback">Having trouble seeing the form? <a href="https://docs.google.com/forms/d/e/1FAIpQLSctBnbzU4FbvHVWlNok71P0j_r8n_x5WsPY4hCyC2NgKD_S9Q/viewform">open it directly</a>.</p>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSctBnbzU4FbvHVWlNok71P0j_r8n_x5WsPY4hCyC2NgKD_S9Q/viewform?embedded=true" title="Contact Block Stack: Skybound" height="1400" style="display: block; width: 100%; max-width: 100%; box-sizing: border-box; border: 0; min-height: 1400px">Loading…</iframe>
+</section>
 
 </div>

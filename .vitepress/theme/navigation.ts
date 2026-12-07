@@ -1,5 +1,8 @@
 import type { IconifyIcon } from '@iconify/vue'
 import blockStackLogo from './assets/block-stack-logo-light.svg'
+import snakeLogo from './assets/snake-logo-light.svg'
+import paperBoatLogo from './assets/paper-boat-logo-light.svg'
+import { catalog, studio } from '../catalog'
 
 export interface NavLink {
   label: string
@@ -12,11 +15,20 @@ export interface Game {
   prefix: string
   /**
    * Per-game accent used for links, focus ring and current-page underline.
-   * Must reach 4.5:1 contrast on --color-paper (#f8f8f1). See design-guidelines skill.
+   * Must reach 4.5:1 contrast on --color-paper (#000000). See design-guidelines skill.
    */
   accentColor: string
+  /** Giant hero title colour. Large display only: must reach 3:1 on #000000. */
+  titleColor?: string
   logo?: string
+  /** One line shown on the Kixan home page. */
+  tagline?: string
   homeHref?: string
+  /** Placeholder artwork for games without a YouTube background. */
+  heroImage?: string
+  trailerVideoId?: string
+  /** Source video width / height, used to cover the hero without letterboxing. */
+  trailerAspectRatio?: number
   downloads?: { appStore?: string; googlePlay?: string }
   links: NavLink[]
   footerLinks?: NavLink[]
@@ -39,15 +51,26 @@ function readLinks(files: Record<string, string>, path: string): NavLink[] | und
   })
 }
 
-export const games: Game[] = [
-  {
-    name: 'Block Stack Skybound',
-    prefix: '/blockstack-skybound/',
-    accentColor: '#b3472d',
-    logo: blockStackLogo,
-    homeHref: '/blockstack-skybound/privacy-policy.html',
-    links: readLinks(navigationFiles, '/blockstack-skybound/navigations.md') ?? [],
-    footerLinks: readLinks(footerFiles, '/blockstack-skybound/footer.md'),
-  },
-]
+export { studio }
 
+const logos: Record<string, string> = {
+  'paper-boat': paperBoatLogo,
+  'classic-90s-snake-game': snakeLogo,
+  'blockstack-skybound': blockStackLogo,
+}
+
+export const games: Game[] = catalog.map((game) => ({
+  name: game.name,
+  prefix: game.prefix,
+  accentColor: game.accentColor,
+  titleColor: game.titleColor,
+  logo: logos[game.id],
+  tagline: game.tagline,
+  homeHref: `${game.prefix}index.html`,
+  heroImage: game.heroImage,
+  trailerVideoId: game.trailerVideoId,
+  trailerAspectRatio: game.trailerAspectRatio,
+  downloads: { appStore: game.ios?.storeUrl, googlePlay: game.android?.storeUrl },
+  links: readLinks(navigationFiles, `${game.prefix}navigations.md`) ?? [],
+  footerLinks: readLinks(footerFiles, `${game.prefix}footer.md`),
+}))

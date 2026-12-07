@@ -1,5 +1,5 @@
 # Navigation links
 
-- [Privacy policy](/blockstack-skybound/privacy-policy.html)
-- [Terms of use](/blockstack-skybound/terms-of-use.html)
+- [Home](/blockstack-skybound/index.html)
+- [Blog](/blockstack-skybound/blog.html)
 - [Contact](/blockstack-skybound/contact.html)
