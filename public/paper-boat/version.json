@@ -1,6 +1,6 @@
 {
-  "android": "1.0.0",
-  "ios": "1.0.0",
+  "android": "1.0.1",
+  "ios": "1.0.1",
   "message": {
     "heading": "Update available",
     "toast": "A new version is available. Update now!",
