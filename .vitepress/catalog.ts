@@ -63,7 +63,7 @@ export const catalog: CatalogGame[] = [
     icon: '/blockstack-skybound/app-icon.png',
     accentColor: '#d9825e',
     titleColor: '#91340f',
-    trailerVideoId: '3Fbx3F3CrbI',
+    trailerVideoId: 'wXeOFvCaLQU',
     android: {
       packageId: 'blockstack.skybound',
       storeUrl: 'https://play.google.com/store/apps/details?id=blockstack.skybound&hl=en',
