@@ -2,6 +2,7 @@ import type { IconifyIcon } from '@iconify/vue'
 import blockStackLogo from './assets/block-stack-logo-light.svg'
 import snakeLogo from './assets/snake-logo-light.svg'
 import paperBoatLogo from './assets/paper-boat-logo-light.svg'
+import sheruHeistLogo from './assets/sheru-heist-logo.png'
 import { catalog, studio } from '../catalog'
 
 export interface NavLink {
@@ -57,6 +58,7 @@ const logos: Record<string, string> = {
   'paper-boat': paperBoatLogo,
   'classic-90s-snake-game': snakeLogo,
   'blockstack-skybound': blockStackLogo,
+  'sheru-bhai-royal-heist': sheruHeistLogo,
 }
 
 export const games: Game[] = catalog.map((game) => ({

@@ -35,6 +35,17 @@ Guest-facing pages for our games, hosted at [devkixan.com](https://devkixan.com/
 - [Terms of use](paper-boat/terms-of-use.md) — `/paper-boat/terms-of-use.html`
 - [Contact](paper-boat/contact.md) — `/paper-boat/contact.html`
 
+### Sheru Bhai: Royal Heist
+
+In development (Godot project: `../sheru-heist`). No blog yet. The privacy
+policy and terms describe the planned release (AdMob ads, local progress);
+recheck them against the release build.
+
+- [Home](sheru-bhai-royal-heist/index.md) — `/sheru-bhai-royal-heist/index.html`
+- [Privacy policy](sheru-bhai-royal-heist/privacy-policy.md) — `/sheru-bhai-royal-heist/privacy-policy.html`
+- [Terms of use](sheru-bhai-royal-heist/terms-of-use.md) — `/sheru-bhai-royal-heist/terms-of-use.html`
+- [Contact](sheru-bhai-royal-heist/contact.md) — `/sheru-bhai-royal-heist/contact.html`
+
 Add new guest-facing pages and their routes to this list when they are created.
 
 Game headers show Home, Blog and Contact. Privacy policy and terms of use remain

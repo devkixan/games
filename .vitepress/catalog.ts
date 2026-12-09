@@ -70,6 +70,17 @@ export const catalog: CatalogGame[] = [
     },
     ios: { bundleId: 'blockstack.skybound' },
   },
+  {
+    id: 'sheru-bhai-royal-heist',
+    name: 'Sheru Bhai: Royal Heist',
+    prefix: '/sheru-bhai-royal-heist/',
+    tagline: 'Sneak in. Grab the treasure. Don\'t wake Sheru Bhai.',
+    icon: '/sheru-bhai-royal-heist/app-icon.png',
+    accentColor: '#d9a441',
+    titleColor: '#b5761f',
+    android: { packageId: 'dev.sheruheist.game' },
+    ios: { bundleId: 'dev.sheruheist.game' },
+  },
 ]
 
 /** Body of `/api/games.json`. `url` turns a site path into an absolute URL. */
