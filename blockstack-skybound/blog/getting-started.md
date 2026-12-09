@@ -30,6 +30,10 @@ Three perfect drops in a row grow your block and earn a ruby. Focus on the next 
 
 Spend earned rubies on themes when you want a different setting for your next run. You can also adjust sound, vibration and reduced motion in the settings to suit the way you play.
 
+## Compare your best
+
+On supported mobile builds, tap your best score on the home screen and choose **Leaderboard** to open the online best-score board. Game Center handles the board on iOS and Play Games handles it on Android. The game submits the best run you play during the current session, along with any better runs you finish afterward.
+
 [Back to the blog](../blog.html)
 
 </article>

@@ -25,6 +25,10 @@ Spend rubies in the store to unlock themes, from sunlit Summer and Spring to Blo
 
 Track your personal best and stats, adjust sound and volume, switch vibration on or off, and turn on reduced motion for calmer menus.
 
+## Climb the leaderboard
+
+On supported mobile builds, tap your best score on the home screen and choose **Leaderboard** to view the online best-score board. iOS uses Game Center and Android uses Play Games. The game signs in only when you open the leaderboard and submits your best run from the current session, followed by any better runs you finish during that session. Your saved local best and blocks stacked after an ad continue are not submitted. The leaderboard may be unavailable or still coming soon on some builds.
+
 ## Ads and your data
 
 The mobile game shows a banner ad and occasional full-screen ads. Watching an optional rewarded ad can earn bonus rubies or a second chance after a game over. Your best score, rubies, themes and settings are stored on your device only. We do not back them up and cannot restore them if you clear data, uninstall or change devices.

@@ -8,7 +8,7 @@ title: "Terms of use | Block Stack: Skybound"
 
 **Effective date:** November 10, 2026
 
-**Last updated:** November 21, 2026
+**Last updated:** December 9, 2026
 
 ## About these terms
 
@@ -24,13 +24,17 @@ The mobile game contains ads: a banner ad and full-screen ads. Occasional inters
 
 You earn rubies by playing, for example by dropping blocks perfectly in a row, or by watching rewarded ads. Rubies are in-game units used to unlock themes. They have no cash value, are not real money, and cannot be redeemed for money, exchanged, or transferred to another player. Theme prices, rewards and availability may change. Because rubies and themes exist only on your device, they are lost if your game data is erased and we cannot restore them.
 
+## Leaderboards
+
+Supported mobile builds may offer an optional online best-score leaderboard through Game Center on iOS or Play Games on Android. You can open it from the best-score sheet. The game signs in to the relevant platform service only when you choose **Leaderboard**, then submits your best run from the current session and any better runs completed during that session. Your saved local best and blocks stacked after an ad continue are not submitted. Your score, rank and platform profile details may be visible to other players. You must not submit scores obtained by cheating, tampering with the game or its data, or exploiting bugs, and we may hide or remove such scores or reset the leaderboard where the platform allows. The leaderboard, sign-in and displayed rankings are provided by Apple or Google and may be unavailable, changed or removed. Their applicable terms and privacy practices govern your use of those services.
+
 ## Your progress
 
 Scores, rubies, unlocked themes and other progress are stored locally on your device. We do not back up this game data and cannot restore it if it is lost. Clearing game data, uninstalling the game, changing devices or a device failure may permanently erase your progress. The Android app opts out of Android's app-data backup; on iOS, device backups may include app data depending on your settings. Restoration from any device or platform backup is not guaranteed.
 
 ## Third-party services and privacy
 
-Ads, update checks, rating prompts and other third-party services may be subject to their providers' terms and privacy practices. Our [privacy policy](privacy-policy.html) explains how information is handled in connection with the game.
+Ads, leaderboards, update checks, rating prompts and other third-party services may be subject to their providers' terms and privacy practices. Our [privacy policy](privacy-policy.html) explains how information is handled in connection with the game.
 
 ## Changes and availability
 

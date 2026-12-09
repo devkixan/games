@@ -7,7 +7,7 @@ title: "Privacy policy | Block Stack: Skybound"
 <div class="prose">
 
 **Effective date:** November 10, 2026  
-**Last updated:** November 21, 2026
+**Last updated:** December 9, 2026
 
 ## About this policy
 
@@ -18,6 +18,12 @@ This policy explains how Kixan, the developer of Block Stack: Skybound ("we", "u
 The game stores your best score, gameplay statistics (games played, total and last score), ruby balance, unlocked and selected themes, sound, volume, vibration, motion and bird-animation preferences, and a counter used to decide when to show an occasional ad, locally on your device. We do not receive this data, do not require an account, and do not back up this game data, so we cannot restore it if it is lost. Clearing the game's storage, uninstalling it, changing devices or a device failure may permanently erase your progress.
 
 The Android app opts out of Android's app-data backup. On iOS, device backups (such as iCloud or computer backups) may include app data depending on your settings. Restoration from any device or platform backup depends on those settings and is not guaranteed.
+
+## Leaderboards
+
+Supported mobile builds offer an optional online best-score leaderboard through Game Center on iOS or Play Games on Android. The game signs in to the relevant platform service only when you choose **Leaderboard**. It then submits your best run from the current session and opens that service's leaderboard; better runs completed later in the same session may also be submitted. The game does not submit your saved local best, and blocks stacked after an ad continue do not count toward a submitted score. The feature needs an internet connection and may be unavailable or disabled in some builds.
+
+The game has no developer-operated leaderboard or game account, and we do not receive your platform account credentials. Apple or Google handles sign-in, score submission and the leaderboard view, and processes your platform account, profile and leaderboard activity under [Apple's privacy policy](https://www.apple.com/legal/privacy/) or [Google's privacy policy](https://policies.google.com/privacy), as applicable. Your submitted score, rank and platform profile details, such as your nickname or avatar, may be visible to other players and to us through the platform service, depending on your Game Center or Play Games settings.
 
 ## Advertising
 
@@ -45,7 +51,7 @@ Game progress and preferences are stored on your device using local storage, wit
 
 ## Retention, sharing and transfers
 
-Game progress is stored locally until it is removed or overwritten, subject to any device backup. Support messages may be retained for as long as needed to handle requests, resolve disputes and meet legal obligations. Google and any other advertising or support providers handle information under their own applicable terms and retention practices. These providers may process information in countries other than your own.
+Game progress is stored locally until it is removed or overwritten, subject to any device backup. Leaderboard scores and related account activity are retained and displayed by Game Center or Play Games under their own retention and privacy practices; we cannot delete those records from the platform on your behalf. Support messages may be retained for as long as needed to handle requests, resolve disputes and meet legal obligations. Google and any other advertising, leaderboard or support providers handle information under their own applicable terms and retention practices. These providers may process information in countries other than your own.
 
 ## Your privacy choices and rights
 
@@ -53,9 +59,11 @@ Depending on where you live, you may have rights to request access to, correctio
 
 You can remove locally stored game data using your device or browser controls, or by uninstalling the game. This may permanently erase your progress and does not necessarily delete backups or information held by third parties.
 
+To manage or remove leaderboard activity, use the privacy and account controls provided by Game Center or Play Games, as applicable. You can also contact us through the [contact page](contact.html) with questions, but we cannot directly edit or delete records held by those platform services.
+
 ## Children
 
-Block Stack: Skybound is intended for users aged 13 and above and is not directed to children under 13. We do not knowingly collect personal information from children under 13. Parents and guardians who have questions about a child’s information or wish to request its deletion can reach us through our [contact page](contact.html). If you believe a child under 13 has contacted us, let us know through the contact page and we will delete the message. Advertising providers may process information as described above; available choices depend on the device and applicable settings.
+Block Stack: Skybound is intended for users aged 13 and above and is not directed to children under 13. We do not knowingly collect personal information from children under 13. Parents and guardians who have questions about a child’s information or wish to request its deletion can reach us through our [contact page](contact.html). If you believe a child under 13 has contacted us, let us know through the contact page and we will delete the message. Advertising and leaderboard providers may process information as described above; available choices depend on the device, platform account and applicable settings, and Game Center and Play Games apply their own age and account requirements.
 
 ## Changes to this policy
 
