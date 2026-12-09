@@ -12,11 +12,11 @@ title: "Privacy policy | Sheru Bhai: Royal Heist"
 
 This policy explains how Kixan (“we”, “us” or “our”) handles information in Sheru Bhai: Royal Heist (the “game”) and when you contact us. It covers the Android and iOS apps. You can reach us through our [contact page](contact.html).
 
-You do not need an account to play. The game does not ask for your real name, email address, phone number, precise location or payment details.
+You do not need an account to play. The game has no online features such as accounts, leaderboards, multiplayer or cloud saves, and gameplay does not need an internet connection. The game does not ask for your real name, email address, phone number, precise location or payment details.
 
 ## Information saved on your device
 
-The game saves your progress and settings on your device. This information is not sent to us.
+The game saves your progress and settings on your device. This information is not sent to us or uploaded to any online service.
 
 We do not receive or provide a developer backup of this local game data. We cannot restore it if it is lost. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress.
 

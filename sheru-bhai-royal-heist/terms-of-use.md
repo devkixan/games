@@ -22,7 +22,7 @@ The game is a fictional, cartoon stealth adventure. Its sneaking and heist theme
 
 ## Your progress and data loss
 
-Your progress and settings are saved locally on your device. We do not provide a developer backup and cannot restore lost game data. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress.
+Your progress and settings are saved locally on your device. The game has no accounts, cloud saves or online leaderboards. We do not provide a developer backup and cannot restore lost game data. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress.
 
 Device or platform backups may include app data depending on your device and settings; restoration is not guaranteed.
 
