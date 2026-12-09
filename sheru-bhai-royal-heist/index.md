@@ -1,6 +1,6 @@
 ---
 pageTitle: "Sheru Bhai: Royal Heist"
-description: "Sneak into Sheru Bhai's royal mansion as Veru the monkey, steal the treasure and escape."
+description: "Sneak into Sheru Bhai's royal mansion, steal the treasure and escape."
 title: "Sheru Bhai: Royal Heist"
 ---
 
@@ -8,7 +8,7 @@ title: "Sheru Bhai: Royal Heist"
 
 ## About the game
 
-Sheru Bhai: Royal Heist is a 3D stealth adventure for mobile. You play as Veru, a mischievous monkey who sneaks into Sheru Bhai's royal mansion to steal its most valuable treasures.
+Sheru Bhai: Royal Heist is a 3D stealth adventure for mobile. You sneak into Sheru Bhai's royal mansion to steal its most valuable treasures.
 
 Creep past patrols, stay out of sight and keep your steps quiet. Find hidden keys, read the clues, crack the puzzles that guard each room, then find a way out before anyone raises the alarm.
 
