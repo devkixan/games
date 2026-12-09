@@ -36,6 +36,7 @@
   --color-on-inverse-muted: #3d4142;
   --color-overlay: rgb(0 0 0 / 0.7); /* modal backdrop */
   --color-hero-shade: rgb(0 0 0 / 0.8); /* readability over hero artwork */
+  --color-hero-shade-soft: rgb(0 0 0 / 0.45); /* fade from text column into hero video */
 
   /* ---- Color: accent ---- */
   --color-accent: #8e1d1d;         /* blood red — decorative only (rules, marks), fails text contrast */
@@ -126,8 +127,8 @@
   --header-height: 80px;     /* masthead bar, including vertical padding */
   --game-hero-height: 640px;
   --game-hero-height-mobile: 580px;
-  --game-hero-blur-soft: 8px;
-  --game-hero-blur-strong: 20px;
+  --game-hero-blur-soft: 4px;
+  --game-hero-blur-strong: 10px;
   --masthead-max: var(--layout-prose); /* masthead + menu panel share the reading column */
   --mark-block: 10px;        /* brand-mark square */
 

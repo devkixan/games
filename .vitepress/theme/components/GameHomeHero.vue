@@ -68,8 +68,8 @@ const videoControlLabel = computed(() => {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, var(--color-paper) 10%, var(--color-hero-shade) 45%, transparent 100%),
-    linear-gradient(to top, var(--color-paper), transparent 80%);
+  background: linear-gradient(to right, var(--color-hero-shade) 0%, var(--color-hero-shade-soft) 35%, transparent 65%),
+    linear-gradient(to top, var(--color-paper), transparent 40%);
 }
 .game-home-image { width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: 0.65; }
 .game-home-video { position: absolute; inset: 0; container-type: size; pointer-events: none; background: var(--color-paper); }
@@ -84,12 +84,12 @@ const videoControlLabel = computed(() => {
 .game-home-blur, .game-home-blur::after { position: absolute; inset: 0; }
 .game-home-blur {
   backdrop-filter: blur(var(--game-hero-blur-soft));
-  mask-image: linear-gradient(to top right, black 15%, transparent 85%);
+  mask-image: linear-gradient(to top right, black, transparent 50%);
 }
 .game-home-blur::after {
   content: '';
   backdrop-filter: blur(var(--game-hero-blur-strong));
-  mask-image: linear-gradient(to top right, black, transparent 65%);
+  mask-image: linear-gradient(to top right, black, transparent 30%);
 }
 .game-home-inner {
   display: flex;
@@ -109,7 +109,7 @@ const videoControlLabel = computed(() => {
 
 @media (max-width: 700px) {
   .game-home-art::after {
-    background: linear-gradient(to top, var(--color-paper) 10%, var(--color-hero-shade) 55%, transparent 100%);
+    background: linear-gradient(to top, var(--color-paper) 5%, var(--color-hero-shade) 40%, transparent 75%);
   }
   .game-home-inner { min-height: max(var(--game-hero-height-mobile), calc(100svh - var(--header-height))); padding-block: var(--space-12) var(--space-8); }
   .game-home-copy { max-width: 100%; }
