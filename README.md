@@ -46,6 +46,17 @@ recheck them against the release build.
 - [Terms of use](sheru-bhai-royal-heist/terms-of-use.md) — `/sheru-bhai-royal-heist/terms-of-use.html`
 - [Contact](sheru-bhai-royal-heist/contact.md) — `/sheru-bhai-royal-heist/contact.html`
 
+### Sheru Bhai: Underworld
+
+Upcoming (hidden from the home page, navigation and games API). The privacy
+policy and terms describe the planned release (AdMob banner and rewarded ads,
+local coin balance, 18+ audience); recheck them against the release build.
+
+- [Home](sheru-bhai-underworld/index.md) — `/sheru-bhai-underworld/index.html`
+- [Privacy policy](sheru-bhai-underworld/privacy-policy.md) — `/sheru-bhai-underworld/privacy-policy.html`
+- [Terms of use](sheru-bhai-underworld/terms-of-use.md) — `/sheru-bhai-underworld/terms-of-use.html`
+- [Contact](sheru-bhai-underworld/contact.md) — `/sheru-bhai-underworld/contact.html`
+
 Add new guest-facing pages and their routes to this list when they are created.
 
 Game headers show Home, Blog and Contact. Privacy policy and terms of use remain
