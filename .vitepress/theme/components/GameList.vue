@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
-import { games } from '../navigation'
+import { releasedGames } from '../navigation'
 import StoreLinks from './StoreLinks.vue'
 </script>
 
 <template>
   <section class="game-list" aria-label="Games">
     <article
-      v-for="game in games"
+      v-for="game in releasedGames"
       :key="game.prefix"
       class="game-card"
       :style="{ '--game-title': game.titleColor, '--game-accent': game.accentColor }"

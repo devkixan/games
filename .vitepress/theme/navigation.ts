@@ -3,6 +3,7 @@ import blockStackLogo from './assets/block-stack-logo-light.svg'
 import snakeLogo from './assets/snake-logo-light.svg'
 import paperBoatLogo from './assets/paper-boat-logo-light.svg'
 import sheruHeistLogo from './assets/sheru-heist-logo.png'
+import sheruUnderworldLogo from './assets/sheru-underworld-logo.png'
 import { catalog, studio } from '../catalog'
 
 export interface NavLink {
@@ -25,6 +26,8 @@ export interface Game {
   /** One line shown on the Kixan home page. */
   tagline?: string
   homeHref?: string
+  /** In development: kept off the Kixan home page and studio navigation. */
+  upcoming?: boolean
   /** Placeholder artwork for games without a YouTube background. */
   heroImage?: string
   trailerVideoId?: string
@@ -59,6 +62,7 @@ const logos: Record<string, string> = {
   'classic-90s-snake-game': snakeLogo,
   'blockstack-skybound': blockStackLogo,
   'sheru-bhai-royal-heist': sheruHeistLogo,
+  'sheru-bhai-underworld': sheruUnderworldLogo,
 }
 
 export const games: Game[] = catalog.map((game) => ({
@@ -69,6 +73,7 @@ export const games: Game[] = catalog.map((game) => ({
   logo: logos[game.id],
   tagline: game.tagline,
   homeHref: `${game.prefix}index.html`,
+  upcoming: game.upcoming,
   heroImage: game.heroImage,
   trailerVideoId: game.trailerVideoId,
   trailerAspectRatio: game.trailerAspectRatio,
@@ -76,3 +81,6 @@ export const games: Game[] = catalog.map((game) => ({
   links: readLinks(navigationFiles, `${game.prefix}navigations.md`) ?? [],
   footerLinks: readLinks(footerFiles, `${game.prefix}footer.md`),
 }))
+
+/** Released games, shown on the Kixan home page and in the studio navigation. */
+export const releasedGames = games.filter((game) => !game.upcoming)

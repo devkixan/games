@@ -9,8 +9,8 @@ export interface CatalogGame {
   prefix: string
   /** One line shown on the Kixan home page and in cross-promo ads. */
   tagline: string
-  /** Square app icon under `public/`, 512 x 512 PNG. */
-  icon: string
+  /** Square app icon under `public/`, 512 x 512 PNG. Required once the game is released. */
+  icon?: string
   accentColor: string
   titleColor?: string
   heroImage?: string
@@ -18,6 +18,8 @@ export interface CatalogGame {
   trailerAspectRatio?: number
   android?: { packageId: string; storeUrl?: string }
   ios?: { bundleId: string; storeUrl?: string }
+  /** In development: has its own pages but stays off the home page, studio nav and games API. */
+  upcoming?: boolean
 }
 
 export const studio = {
@@ -80,6 +82,16 @@ export const catalog: CatalogGame[] = [
     titleColor: '#b5761f',
     android: { packageId: 'dev.sheruheist.game' },
     ios: { bundleId: 'dev.sheruheist.game' },
+    upcoming: true,
+  },
+  {
+    id: 'sheru-bhai-underworld',
+    name: 'Sheru Bhai: Underworld',
+    prefix: '/sheru-bhai-underworld/',
+    tagline: 'Rise through the underworld and run the city.',
+    accentColor: '#ff4436',
+    titleColor: '#e52521',
+    upcoming: true,
   },
 ]
 
@@ -88,11 +100,11 @@ export function gamesApi(url: (path: string) => string) {
   return {
     version: 1,
     studio: { name: studio.name, logo: url(studio.logo), website: url('/'), youtube: studio.youtube },
-    games: catalog.map((game) => ({
+    games: catalog.filter((game) => !game.upcoming).map((game) => ({
       id: game.id,
       name: game.name,
       text: game.tagline,
-      icon: url(game.icon),
+      icon: url(game.icon!),
       website: url(`${game.prefix}index.html`),
       color: game.accentColor,
       android: game.android ? { packageId: game.android.packageId, storeUrl: game.android.storeUrl ?? null } : null,

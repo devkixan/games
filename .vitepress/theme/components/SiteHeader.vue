@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
 import { useData, withBase } from 'vitepress'
-import { games, studio, type Game } from '../navigation'
+import { releasedGames, studio, type Game } from '../navigation'
 import StoreLinks from './StoreLinks.vue'
 
 const props = defineProps<{ game?: Game }>()
 const { page } = useData()
 // Studio pages (no game) link to each game's home.
-const links = computed(() => props.game?.links ?? games.map((g) => ({ label: g.name, href: g.homeHref ?? `${g.prefix}index.html` })))
+const links = computed(() => props.game?.links ?? releasedGames.map((g) => ({ label: g.name, href: g.homeHref ?? `${g.prefix}index.html` })))
 const menu = ref<HTMLDetailsElement>()
 // Close the mobile menu after client-side navigation.
 watch(() => page.value.relativePath, () => { if (menu.value) menu.value.open = false })
