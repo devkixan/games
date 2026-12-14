@@ -39,6 +39,7 @@ export const catalog: CatalogGame[] = [
     accentColor: '#79aee0',
     titleColor: '#4f86b8',
     heroImage: '/paper-boat/blog/getting-started.png',
+    trailerVideoId: 'enE6CutfrLE',
     android: { packageId: 'kixan.paperboatriverrush' },
     ios: { bundleId: 'kixan.paperboatriverrush' },
   },
