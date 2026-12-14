@@ -1,9 +1,9 @@
 import { defineConfig } from 'vitepress'
 import tailwindcss from '@tailwindcss/vite'
-import { mkdir, writeFile } from 'node:fs/promises'
+import { copyFile, mkdir, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import { gamesApi } from './catalog'
+import { catalog, gamesApi } from './catalog'
 
 // Full production root, including any deployment-specific base path.
 // GitHub Pages reports its base URL as http://, but the site is served over
@@ -103,6 +103,13 @@ export default defineConfig({
     const dir = join(siteConfig.outDir, 'api')
     await mkdir(dir, { recursive: true })
     await writeFile(join(dir, 'games.json'), gamesJson())
+    // Every game page also serves the root app-ads.txt, e.g. /paper-boat/app-ads.txt.
+    const appAds = join(siteConfig.outDir, 'app-ads.txt')
+    for (const game of catalog) {
+      const gameDir = join(siteConfig.outDir, game.id)
+      await mkdir(gameDir, { recursive: true })
+      await copyFile(appAds, join(gameDir, 'app-ads.txt'))
+    }
   },
   vite: { plugins: [tailwindcss(), gamesApiDev] },
 })
