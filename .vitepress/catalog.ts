@@ -40,7 +40,10 @@ export const catalog: CatalogGame[] = [
     titleColor: '#4f86b8',
     heroImage: '/paper-boat/blog/getting-started.png',
     trailerVideoId: 'enE6CutfrLE',
-    android: { packageId: 'kixan.paperboatriverrush' },
+    android: {
+      packageId: 'kixan.paperboatriverrush',
+      storeUrl: 'https://play.google.com/store/apps/details?id=kixan.paperboatriverrush',
+    },
     ios: { bundleId: 'kixan.paperboatriverrush' },
   },
   {
