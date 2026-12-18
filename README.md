@@ -60,11 +60,15 @@ local coin balance, 18+ audience); recheck them against the release build.
 ### AR Battleground
 
 Upcoming (Godot project: `../ar-battleground`; hidden from the home page,
-navigation and games API). No logo, blog, contact form, privacy policy or terms
-yet: add the privacy policy and terms once the game's ads, data and audience are
-known.
+navigation and games API). No logo or blog yet. The privacy policy and terms
+describe the planned release (AdMob banner, interstitial and rewarded ads,
+camera AR through ARKit and ARCore with images processed on the device, local
+coins and themes, 18+ audience), checked against the scaffold on December 18,
+2026; recheck them once the AR plugin and real gameplay land.
 
 - [Home](ar-battleground/index.md) — `/ar-battleground/index.html`
+- [Privacy policy](ar-battleground/privacy-policy.md) — `/ar-battleground/privacy-policy.html`
+- [Terms of use](ar-battleground/terms-of-use.md) — `/ar-battleground/terms-of-use.html`
 - [Contact](ar-battleground/contact.md) — `/ar-battleground/contact.html`
 
 Add new guest-facing pages and their routes to this list when they are created.
