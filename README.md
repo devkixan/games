@@ -57,6 +57,16 @@ local coin balance, 18+ audience); recheck them against the release build.
 - [Terms of use](sheru-bhai-underworld/terms-of-use.md) — `/sheru-bhai-underworld/terms-of-use.html`
 - [Contact](sheru-bhai-underworld/contact.md) — `/sheru-bhai-underworld/contact.html`
 
+### AR Battleground
+
+Upcoming (Godot project: `../ar-battleground`; hidden from the home page,
+navigation and games API). No logo, blog, contact form, privacy policy or terms
+yet: add the privacy policy and terms once the game's ads, data and audience are
+known.
+
+- [Home](ar-battleground/index.md) — `/ar-battleground/index.html`
+- [Contact](ar-battleground/contact.md) — `/ar-battleground/contact.html`
+
 Add new guest-facing pages and their routes to this list when they are created.
 
 Game headers show Home, Blog and Contact. Privacy policy and terms of use remain

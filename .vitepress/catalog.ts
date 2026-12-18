@@ -97,6 +97,15 @@ export const catalog: CatalogGame[] = [
     titleColor: '#e52521',
     upcoming: true,
   },
+  {
+    id: 'ar-battleground',
+    name: 'AR Battleground',
+    prefix: '/ar-battleground/',
+    tagline: 'Your world is the battleground.',
+    accentColor: '#4fc9d6',
+    titleColor: '#1f9fb0',
+    upcoming: true,
+  },
 ]
 
 /** Body of `/api/games.json`. `url` turns a site path into an absolute URL. */
