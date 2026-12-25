@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "game": "sheru-bhai-underworld",
+  "releases": [
+    {
+      "version": "1.0.1",
+      "title": "The lab update",
+      "content": "## Sheru's secret lab\nClimb to the mansion's **top floor** and step into the **power pod** to unlock the web.\n\n![The power pod in Sheru's lab](https://devkixan.com/sheru-bhai-underworld/whats-new/lab.webp)\n\n## Also new\n- **The vault:** open it with Sheru's fingerprint and take the crown\n- **Smarter police:** beat one crew and backup is on its way\n- **Dive into the sea:** explore the sea bed, but watch your air"
+    },
+    {
+      "version": "1.0.0",
+      "title": "Welcome to the underworld",
+      "content": "Walk, drive or ride through Sheru's city."
+    }
+  ]
+}

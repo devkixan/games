@@ -129,3 +129,29 @@ Edit `message.heading` and `message.description` to customize the update prompt.
 Edit `message.toast` to customize the update toast text.
 Game clients must read these fields to display the message and should use their
 default copy if the message or any field is missing or empty.
+
+## What's new API
+
+`public/api/whats-new/<game>.json` lists what each version brought, served at
+`/api/whats-new/<game>.json`. Sheru Bhai: Underworld reads it once per launch and
+shows it under Settings > What's new. To announce an update, add a release:
+
+```json
+{
+  "version": "1.0.1",
+  "title": "The lab update",
+  "content": "## Sheru's secret lab\nStep into the **power pod** to unlock the web.\n\n![The power pod](https://devkixan.com/sheru-bhai-underworld/whats-new/lab.webp)"
+}
+```
+
+- `version` must match the app's version. Players on an older version do not see it.
+  The newest 5 releases are shown.
+- `title` is plain text, up to 60 characters.
+- `content` takes 4000 characters and 80 lines (10 to 20 lines read best), with
+  `**bold**`, `## ` headings, `- ` lists, `[words](https://...)` links and
+  `![words](https://devkixan.com/...)` pictures on a line of their own.
+- Pictures go under `public/<game>/whats-new/`: WebP, 640 x 360, at most 512 KB,
+  showing gameplay, one or two per release. The game caches them by URL, so give a
+  changed picture a new file name.
+
+`npm test` checks these limits.

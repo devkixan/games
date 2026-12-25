@@ -6,7 +6,7 @@ title: "Privacy policy | Sheru Bhai: Underworld"
 
 <div class="prose">
 
-**Last revised:** December 11, 2026
+**Last revised:** December 25, 2026
 
 ## About this policy
 
@@ -16,9 +16,17 @@ You do not need an account to play. The game does not ask for your real name, em
 
 ## Information saved on your device
 
-The game saves your coin balance, your sound, music and vibration settings, and when you last chose to be reminded later about an app update, on your device. This information is not sent to us.
+The game saves the following on your device:
 
-We do not receive or provide a developer backup of this local game data. We cannot restore it if it is lost. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress and balance.
+- your progress, such as your coin balance, experience, mini-game scores and the time of day in the game;
+- your choices, such as characters' outfits and your sound, music, vibration, camera, graphics and battery settings;
+- pictures taken with the in-game phone's camera, which show only the game world; the game does not use your device's camera or photo library;
+- when you last chose to be reminded later about an app update, and the latest version whose What's new notes you opened; and
+- downloaded copies of our games list, game icons, in-game billboard pictures, and What's new notes and pictures.
+
+This information is not sent to us. The calls, messages and photo feed on the in-game phone are part of the game: they involve only its fictional characters and are not shared with anyone.
+
+We do not receive or provide a developer backup of this local game data. We cannot restore it if it is lost. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress, balance and in-game pictures.
 
 A device or platform backup may include app data depending on your device and settings. Restoration from any device or platform backup is not guaranteed.
 
@@ -26,8 +34,10 @@ A device or platform backup may include app data depending on your device and se
 
 The game uses Google AdMob to show ads:
 
-- **Banner ads** at the bottom of menu screens. Banners are not shown during play.
-- **Optional rewarded ads.** You choose whether to watch one for the coins offered.
+- **Banner ads** at the bottom of menu screens, and a larger banner that may appear beside the loading bar. Banners are not shown during play.
+- **Optional rewarded ads,** where the game offers them. You choose whether to watch one for the reward offered.
+
+Billboards inside the game world show our own promotions, such as our other games, or fictional ads. They are not served by AdMob.
 
 Ads need an internet connection and may not always be available; the game stays playable without them.
 
@@ -35,9 +45,13 @@ Google and its advertising partners may process your IP address, approximate loc
 
 Learn more in [Google's Privacy Policy](https://policies.google.com/privacy), [how Google uses information from partner apps](https://policies.google.com/technologies/partner-sites) and [Google's Mobile Ads data guidance](https://developers.google.com/admob/android/privacy/play-data-disclosure).
 
+### Ad content
+
+The game asks AdMob to limit ads to content rated for teens or for younger or general audiences, and to leave out ads rated for mature audiences only. Google and advertisers classify the ads, so we cannot guarantee that every ad matches its rating. This limit applies to the content of ads. It does not change the age requirement below.
+
 ### Your advertising choices
 
-When the app starts, it checks advertising consent status and, where required, shows Google's consent message before ads are requested. Where Google requires it, **Privacy options** in the game's settings lets you review or change your choices. The choices shown depend on your location and the advertising service's configuration.
+When the app starts, it checks advertising consent status and, where required, shows Google's consent message before ads are requested. Where Google requires it, **Privacy options** on the game's Info screen lets you review or change your choices. The choices shown depend on your location and the advertising service's configuration.
 
 The iOS app does not ask for permission to track you through Apple's App Tracking Transparency. Your device may also offer controls to reset or limit advertising identifiers. Available choices depend on your location and device.
 
@@ -45,13 +59,13 @@ The iOS app does not ask for permission to track you through Apple's App Trackin
 
 The game may check a public update file at startup when an update-check URL is configured. The check does not send your saved game data. If the check fails, the game continues normally.
 
-The **More games** screen downloads a public list of our other games and their icons from our website. This request does not send your saved game data.
+The game downloads a public list of our other games, their icons and any billboard pictures for the **More games** screen and the billboards in the game world. It also downloads the public **What's new** notes at startup, and their pictures when you open them. These requests do not send your saved game data.
 
 As with other web requests, the hosts of these files receive your IP address and request details.
 
-The **Rate** button in About opens the game's App Store or Google Play page. The store handles any rating or review you submit.
+The **Rate us** button on the Info screen opens the game's App Store or Google Play page. The store handles any rating or review you submit.
 
-Opening our website, contact form, a store page or a provider link makes a request to the relevant service. That service may receive your IP address, browser or device details, and request information under its own privacy practices.
+Opening our website, contact form, YouTube channel, a store page or a provider link makes a request to the relevant service. That service may receive your IP address, browser or device details, and request information under its own privacy practices.
 
 ## Contact and support
 
@@ -75,7 +89,11 @@ Depending on where you live, you may have rights to request access to, correctio
 
 ## Age requirement
 
-Sheru Bhai: Underworld is intended for players aged 18 and over and is not directed to children or teenagers. Age-related privacy requirements vary by location. A parent or guardian who believes a child has sent us personal information can use our [contact page](contact.html) to request help or deletion.
+Sheru Bhai: Underworld is intended for players aged 18 and over and is not directed to children or teenagers. The game does not ask for or verify your age.
+
+App stores also show content ratings, which can differ by country or region. Those ratings describe the game's content. They do not mean that the game is intended for children or teenagers, and a lower store rating does not change our age requirement. Our [terms of use](terms-of-use.html) describe the game's content.
+
+Age-related privacy requirements vary by location. A parent or guardian who believes a child has sent us personal information can use our [contact page](contact.html) to request help or deletion.
 
 ## Changes to this policy
 
