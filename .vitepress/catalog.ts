@@ -93,8 +93,8 @@ export const catalog: CatalogGame[] = [
     name: 'Sheru Bhai: Underworld',
     prefix: '/sheru-bhai-underworld/',
     tagline: 'Rise through the underworld and run the city.',
-    accentColor: '#ff4436',
-    titleColor: '#e52521',
+    accentColor: '#f5c542',
+    titleColor: '#d99a1e',
     upcoming: true,
   },
   {
