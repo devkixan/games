@@ -108,6 +108,14 @@ its staged AdMob integration) on November 24, 2026. Before publishing, verify th
 build, SDKs and any mediation partners, consent controls, platform disclosures,
 and delivery of support/privacy requests through the supplied form against them.
 
+## Crawlers
+
+`public/robots.txt` blocks everything except what it allows: pages, styles, scripts,
+images, `sitemap.xml` and `app-ads.txt`. JSON read by the game apps (`/api/`,
+`version.json`) and `whats-new/` images stay blocked; the apps are unaffected. If
+pages start using a new file type outside `/assets/`, add an `Allow` rule for it.
+The files stay public, so never put secrets in them.
+
 ## Version manifests
 
 Each game's `public/<game>/version.json` contains the latest `android` and `ios`

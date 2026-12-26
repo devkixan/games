@@ -1,0 +1,31 @@
+# Only what is allowed here may be crawled: pages, what they need to render,
+# and the files search engines and ad networks read. All else is blocked,
+# including the JSON and images read only by the game apps.
+User-agent: *
+Disallow: /
+
+# Pages
+Allow: /$
+Allow: /?
+Allow: /*/$
+Allow: /*/?
+Allow: /*.html
+
+# Styles, scripts, fonts and images
+Allow: /assets/
+Allow: /vp-icons.css
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.webp
+Allow: /*.svg
+
+# Search engines and ad networks
+Allow: /sitemap.xml
+Allow: /app-ads.txt
+Allow: /*/app-ads.txt
+
+# App-only images; longer than the image rules above, so this wins
+Disallow: /*/whats-new/
+
+Sitemap: https://devkixan.com/sitemap.xml
