@@ -1,14 +1,14 @@
 ---
-pageTitle: "Sheru Bhai: Underworld"
-description: "Sheru Bhai: Underworld is a new mobile game from Kixan, coming soon."
-title: "Sheru Bhai: Underworld"
+pageTitle: "Sheru Bhai: Open World Sim"
+description: "Sheru Bhai: Open World Sim is a new mobile game from Kixan, coming soon."
+title: "Sheru Bhai: Open World Sim"
 ---
 
 <div class="prose">
 
 ## Coming soon
 
-Sheru Bhai: Underworld is in development for Android and iOS. Store links will appear here when the game is released.
+Sheru Bhai: Open World Sim is in development for Android and iOS. Store links will appear here when the game is released.
 
 ## Need help?
 

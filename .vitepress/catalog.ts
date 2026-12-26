@@ -90,11 +90,11 @@ export const catalog: CatalogGame[] = [
   },
   {
     id: 'sheru-bhai-underworld',
-    name: 'Sheru Bhai: Underworld',
+    name: 'Sheru Bhai: Open World Sim',
     prefix: '/sheru-bhai-underworld/',
     tagline: 'Rise through the underworld and run the city.',
-    accentColor: '#f5c542',
-    titleColor: '#d99a1e',
+    accentColor: '#f5bf46',
+    titleColor: '#dfa02b',
     upcoming: true,
   },
   {

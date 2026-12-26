@@ -1,7 +1,7 @@
 ---
 pageTitle: Contact us
-description: "Get in touch about Sheru Bhai: Underworld."
-title: "Contact us | Sheru Bhai: Underworld"
+description: "Get in touch about Sheru Bhai: Open World Sim."
+title: "Contact us | Sheru Bhai: Open World Sim"
 hidePageIntro: true
 ---
 
@@ -14,7 +14,7 @@ hidePageIntro: true
 
 <section class="contact-form-section" aria-label="Contact form">
   <p class="contact-form-fallback">Having trouble seeing the form? <a href="https://forms.gle/iqFfHTLymhmDQQ9o6">open it directly</a>.</p>
-  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScy99uOBdmXOPWB-Pb9CnzJR6mkLLHPKplszxKurprU8uxh_w/viewform?embedded=true" title="Contact Sheru Bhai: Underworld" height="1400" style="display: block; width: 100%; max-width: 100%; box-sizing: border-box; border: 0; min-height: 1400px">Loading…</iframe>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScy99uOBdmXOPWB-Pb9CnzJR6mkLLHPKplszxKurprU8uxh_w/viewform?embedded=true" title="Contact Sheru Bhai: Open World Sim" height="1400" style="display: block; width: 100%; max-width: 100%; box-sizing: border-box; border: 0; min-height: 1400px">Loading…</iframe>
 </section>
 
 </div>

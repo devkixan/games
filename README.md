@@ -46,7 +46,7 @@ recheck them against the release build.
 - [Terms of use](sheru-bhai-royal-heist/terms-of-use.md) — `/sheru-bhai-royal-heist/terms-of-use.html`
 - [Contact](sheru-bhai-royal-heist/contact.md) — `/sheru-bhai-royal-heist/contact.html`
 
-### Sheru Bhai: Underworld
+### Sheru Bhai: Open World Sim
 
 Upcoming (hidden from the home page, navigation and games API). The privacy
 policy and terms describe the planned release (AdMob banner and rewarded ads,
@@ -133,7 +133,7 @@ default copy if the message or any field is missing or empty.
 ## What's new API
 
 `public/api/whats-new/<game>.json` lists what each version brought, served at
-`/api/whats-new/<game>.json`. Sheru Bhai: Underworld reads it once per launch and
+`/api/whats-new/<game>.json`. Sheru Bhai: Open World Sim reads it once per launch and
 shows it under Settings > What's new. To announce an update, add a release:
 
 ```json

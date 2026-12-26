@@ -1,7 +1,7 @@
 ---
 pageTitle: Privacy policy
-description: "How Sheru Bhai: Underworld handles your information."
-title: "Privacy policy | Sheru Bhai: Underworld"
+description: "How Sheru Bhai: Open World Sim handles your information."
+title: "Privacy policy | Sheru Bhai: Open World Sim"
 ---
 
 <div class="prose">
@@ -10,7 +10,7 @@ title: "Privacy policy | Sheru Bhai: Underworld"
 
 ## About this policy
 
-This policy explains how Kixan (“we”, “us” or “our”) handles information in Sheru Bhai: Underworld (the “game”) and when you contact us. It covers the Android and iOS apps. You can reach us through our [contact page](contact.html).
+This policy explains how Kixan (“we”, “us” or “our”) handles information in Sheru Bhai: Open World Sim (the “game”) and when you contact us. It covers the Android and iOS apps. You can reach us through our [contact page](contact.html).
 
 You do not need an account to play. The game does not ask for your real name, email address, phone number, precise location or payment details.
 
@@ -90,7 +90,7 @@ Depending on where you live, you may have rights to request access to, correctio
 
 ## Age requirement
 
-Sheru Bhai: Underworld is intended for players aged 18 and over and is not directed to children or teenagers. The game does not ask for or verify your age.
+Sheru Bhai: Open World Sim is intended for players aged 18 and over and is not directed to children or teenagers. The game does not ask for or verify your age.
 
 App stores also show content ratings, which can differ by country or region. Those ratings describe the game's content. They do not mean that the game is intended for children or teenagers, and a lower store rating does not change our age requirement. Our [terms of use](terms-of-use.html) describe the game's content.
 

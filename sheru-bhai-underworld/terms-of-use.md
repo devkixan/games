@@ -1,7 +1,7 @@
 ---
 pageTitle: Terms of use
-description: "The terms for playing Sheru Bhai: Underworld."
-title: "Terms of use | Sheru Bhai: Underworld"
+description: "The terms for playing Sheru Bhai: Open World Sim."
+title: "Terms of use | Sheru Bhai: Open World Sim"
 ---
 
 <div class="prose">
@@ -10,11 +10,11 @@ title: "Terms of use | Sheru Bhai: Underworld"
 
 ## About these terms
 
-These terms govern your use of Sheru Bhai: Underworld, provided by Kixan (“we”, “us” or “our”). The game is intended for players aged 18 and over and is not directed to children or teenagers. Questions can be sent through our [contact page](contact.html).
+These terms govern your use of Sheru Bhai: Open World Sim, provided by Kixan (“we”, “us” or “our”). The game is intended for players aged 18 and over and is not directed to children or teenagers. Questions can be sent through our [contact page](contact.html).
 
 ## Game content and age ratings
 
-Sheru Bhai: Underworld is a fictional, crime-themed action game with talking animal characters. It contains frequent violence without blood, including fistfights, guns, vehicle crashes and explosions. Players can fight and kill police officers, fight gang members, and shoot and kill bystanders. They can also take police vehicles, be chased and arrested by the police, and drown. Some characters can appear in swimwear. The game does not encourage or approve of violence or crime in real life.
+Sheru Bhai: Open World Sim is a fictional, crime-themed action game with talking animal characters. It contains frequent violence without blood, including fistfights, guns, vehicle crashes and explosions. Players can fight and kill police officers, fight gang members, and shoot and kill bystanders. They can also take police vehicles, be chased and arrested by the police, and drown. Some characters can appear in swimwear. The game does not encourage or approve of violence or crime in real life.
 
 App stores show content ratings based on their own or independent rating systems. Ratings can differ by country or region and can change when the game changes. They describe the game's content and do not replace the age requirement in these terms: the game is intended for players aged 18 and over even where a store shows a lower rating. If a store or local law sets a stricter requirement, that requirement also applies.
 
