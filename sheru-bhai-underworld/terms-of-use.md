@@ -6,7 +6,7 @@ title: "Terms of use | Sheru Bhai: Underworld"
 
 <div class="prose">
 
-**Last revised:** December 25, 2026
+**Last revised:** December 26, 2026
 
 ## About these terms
 
@@ -14,7 +14,7 @@ These terms govern your use of Sheru Bhai: Underworld, provided by Kixan (â€œweâ
 
 ## Game content and age ratings
 
-Sheru Bhai: Underworld is a fictional, crime-themed action game with talking animal characters. It contains frequent violence without blood, including fistfights, guns, vehicle crashes and explosions. Players can fight gang members and police, and can shoot and kill bystanders. The game does not encourage or approve of violence or crime in real life.
+Sheru Bhai: Underworld is a fictional, crime-themed action game with talking animal characters. It contains frequent violence without blood, including fistfights, guns, vehicle crashes and explosions. Players can fight and kill police officers, fight gang members, and shoot and kill bystanders. They can also take police vehicles, be chased and arrested by the police, and drown. Some characters can appear in swimwear. The game does not encourage or approve of violence or crime in real life.
 
 App stores show content ratings based on their own or independent rating systems. Ratings can differ by country or region and can change when the game changes. They describe the game's content and do not replace the age requirement in these terms: the game is intended for players aged 18 and over even where a store shows a lower rating. If a store or local law sets a stricter requirement, that requirement also applies.
 
@@ -24,21 +24,23 @@ The game does not verify your age. Parents and guardians can use the parental co
 
 We give you limited, personal, non-exclusive, non-transferable permission to play the game for your own entertainment, subject to these terms and applicable law. We and our licensors retain rights in the game and its content; these terms do not transfer ownership to you.
 
-Do not use the game unlawfully, interfere with its operation, infringe others' rights, or tamper with the game, its ads or its locally stored data to obtain unauthorized progress, coins or rewards. These restrictions apply only to the extent permitted by applicable law.
+Do not use the game unlawfully, interfere with its operation, infringe others' rights, or tamper with the game, its ads or its locally stored data to obtain unauthorized progress, coins or rewards. These restrictions apply only to the extent permitted by applicable law. Using the secret numbers hidden in the game on the in-game phone's keypad is part of normal play and is allowed.
 
-## Coins and rewards
+## Coins, emotes and rewards
 
-Coins are an in-game feature for use in the game only. They have no monetary value and cannot be exchanged for money, transferred or redeemed outside the game. The game does not sell coins or other items for real money. Where the game offers coins for watching a rewarded ad, they are granted only when the game confirms the reward.
+Coins are an in-game feature for use in the game only. They have no monetary value and cannot be exchanged for money, transferred or redeemed outside the game. The game does not sell coins or other items for real money. The bank, bank card and balance shown in the in-game phone's Wallet are fictional. They are not a real account, card or payment service.
+
+Some emotes can be unlocked by choosing to watch a rewarded ad. Each ad unlocks one emote for the period shown in the offer, currently two months, measured by your device's clock. The unlock is granted only when the game confirms the reward; closing the ad early may mean that you do not receive it. When the period ends, the game may offer another ad to unlock the emote again. When no rewarded ad is ready, the game may let you use these emotes without watching one. Unlocks have no monetary value and cannot be transferred to another device or person.
 
 ## Your progress and data loss
 
-Your progress, coin balance, in-game pictures and settings are saved locally on your device. We do not provide a developer backup and cannot restore lost game data, including coins and in-game pictures. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress, balance and in-game pictures.
+Your progress, coin balance, unlocked emotes, in-game pictures and settings are saved locally on your device. We do not provide a developer backup and cannot restore lost game data, including coins, unlocked emotes and in-game pictures. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress, balance, unlocked emotes and in-game pictures, even if an unlock period has not ended.
 
 Device or platform backups may include app data depending on your device and settings; restoration is not guaranteed.
 
 ## Advertising
 
-The game contains ads served by Google AdMob, including banner ads on menu and loading screens and, where offered, optional rewarded ads. We ask AdMob to leave out ads rated for mature audiences only, but we do not choose or control each ad. Advertising depends on availability, your device, connectivity and the advertising service. An unavailable or incomplete ad does not entitle you to a reward or payment.
+The game contains ads served by Google AdMob, including banner ads on menu and loading screens and optional rewarded ads that unlock certain emotes. We ask AdMob to leave out ads rated for mature audiences only, but we do not choose or control each ad. Advertising depends on availability, your device, connectivity and the advertising service. An unavailable or incomplete ad does not entitle you to a reward or payment.
 
 ## Third-party services and privacy
 

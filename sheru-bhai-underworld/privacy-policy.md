@@ -6,7 +6,7 @@ title: "Privacy policy | Sheru Bhai: Underworld"
 
 <div class="prose">
 
-**Last revised:** December 25, 2026
+**Last revised:** December 26, 2026
 
 ## About this policy
 
@@ -18,15 +18,16 @@ You do not need an account to play. The game does not ask for your real name, em
 
 The game saves the following on your device:
 
-- your progress, such as your coin balance, experience, mini-game scores and the time of day in the game;
+- your progress, such as your coin balance, experience, mini-game scores, powers you have earned, secrets you have found and the time of day in the game;
+- which emotes you have unlocked by watching a rewarded ad, and when each unlock ends;
 - your choices, such as characters' outfits and your sound, music, vibration, camera, graphics and battery settings;
-- pictures taken with the in-game phone's camera, which show only the game world; the game does not use your device's camera or photo library;
+- pictures taken with the in-game phone's camera, which show only the game world; the game does not use your device's camera or photo library, and it keeps the 30 newest pictures and deletes older ones;
 - when you last chose to be reminded later about an app update, and the latest version whose What's new notes you opened; and
-- downloaded copies of our games list, game icons, in-game billboard pictures, and What's new notes and pictures.
+- downloaded copies of our games list, game icons and in-game billboard pictures.
 
-This information is not sent to us. The calls, messages and photo feed on the in-game phone are part of the game: they involve only its fictional characters and are not shared with anyone.
+This information is not sent to us. The calls, messages, notes and photo feed on the in-game phone are part of the game: they involve only its fictional characters and are not shared with anyone. Its keypad does not place real calls, and the game does not read your device's contacts, calls or messages. The bank card and balance in its Wallet are fictional; the game does not ask for or store real card or bank details.
 
-We do not receive or provide a developer backup of this local game data. We cannot restore it if it is lost. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress, balance and in-game pictures.
+We do not receive or provide a developer backup of this local game data. We cannot restore it if it is lost. Clearing app data, uninstalling the game, changing devices or a device failure may permanently erase your progress, balance, unlocked emotes and in-game pictures.
 
 A device or platform backup may include app data depending on your device and settings. Restoration from any device or platform backup is not guaranteed.
 
@@ -35,7 +36,7 @@ A device or platform backup may include app data depending on your device and se
 The game uses Google AdMob to show ads:
 
 - **Banner ads** at the bottom of menu screens, and a larger banner that may appear beside the loading bar. Banners are not shown during play.
-- **Optional rewarded ads,** where the game offers them. You choose whether to watch one for the reward offered.
+- **Optional rewarded ads** that unlock certain emotes for a limited time. The game asks first, and you choose whether to watch one.
 
 Billboards inside the game world show our own promotions, such as our other games, or fictional ads. They are not served by AdMob.
 
@@ -59,13 +60,13 @@ The iOS app does not ask for permission to track you through Apple's App Trackin
 
 The game may check a public update file at startup when an update-check URL is configured. The check does not send your saved game data. If the check fails, the game continues normally.
 
-The game downloads a public list of our other games, their icons and any billboard pictures for the **More games** screen and the billboards in the game world. It also downloads the public **What's new** notes at startup, and their pictures when you open them. These requests do not send your saved game data.
+The game downloads a public list of our other games, their icons and any billboard pictures for the **More games** screen and the billboards in the game world. It also downloads the public **What's new** notes at startup, and their pictures when you open them. The What's new notes and pictures are not saved on your device. These requests do not send your saved game data.
 
 As with other web requests, the hosts of these files receive your IP address and request details.
 
 The **Rate us** button on the Info screen opens the game's App Store or Google Play page. The store handles any rating or review you submit.
 
-Opening our website, contact form, YouTube channel, a store page or a provider link makes a request to the relevant service. That service may receive your IP address, browser or device details, and request information under its own privacy practices.
+Opening our website, contact form, YouTube channel, a store page, a link in the What's new notes or a provider link makes a request to the relevant service. That service may receive your IP address, browser or device details, and request information under its own privacy practices.
 
 ## Contact and support
 
