@@ -71,6 +71,22 @@ coins and themes, 18+ audience), checked against the scaffold on December 18,
 - [Terms of use](ar-battleground/terms-of-use.md) — `/ar-battleground/terms-of-use.html`
 - [Contact](ar-battleground/contact.md) — `/ar-battleground/contact.html`
 
+### The Biker
+
+Upcoming (Godot project: `../the-biker`; hidden from the home page, navigation
+and games API). No logo or contact form yet; contact is by email only. The
+privacy policy and terms describe the planned release (a few AdMob ads, local
+riding record and settings, no accounts, 18+ audience). Local saving was checked
+against the scaffold on December 27, 2026; AdMob was not integrated yet. Recheck
+them once the ads, consent choices, professions and story land.
+
+- [Home](the-biker/index.md) — `/the-biker/index.html`
+- [Blog](the-biker/blog.md) — `/the-biker/blog.html`
+- [Your first ride](the-biker/blog/getting-started.md) — `/the-biker/blog/getting-started.html`
+- [Privacy policy](the-biker/privacy-policy.md) — `/the-biker/privacy-policy.html`
+- [Terms of use](the-biker/terms-of-use.md) — `/the-biker/terms-of-use.html`
+- [Contact](the-biker/contact.md) — `/the-biker/contact.html`
+
 Add new guest-facing pages and their routes to this list when they are created.
 
 Game headers show Home, Blog and Contact. Privacy policy and terms of use remain

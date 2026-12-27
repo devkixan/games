@@ -106,6 +106,16 @@ export const catalog: CatalogGame[] = [
     titleColor: '#1f9fb0',
     upcoming: true,
   },
+  {
+    id: 'the-biker',
+    name: 'The Biker',
+    prefix: '/the-biker/',
+    tagline: 'Pick your bike. Ride the roads and the hills.',
+    accentColor: '#f26b29',
+    titleColor: '#d9561a',
+    heroImage: '/the-biker/blog/first-ride.png',
+    upcoming: true,
+  },
 ]
 
 /** Body of `/api/games.json`. `url` turns a site path into an absolute URL. */
