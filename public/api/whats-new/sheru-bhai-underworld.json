@@ -3,6 +3,11 @@
   "game": "sheru-bhai-underworld",
   "releases": [
     {
+      "version": "2.0.0",
+      "title": "The fire flight update",
+      "content": "## Sheru can fly\nStep into the **power pod** in the lab and choose **fire flight**. Take off on fiery jets and throw fire from his palms.\n\n![Sheru flying over the city on fire jets](https://devkixan.com/sheru-bhai-underworld/whats-new/fire-flight.webp)\n\n## Also new\n- **Phone Shop:** order cars, bikes and friends from the phone, no coins needed\n- **Secret numbers:** find them on walls around the city and dial them\n- **Aura:** a new emote for Sheru, with a golden lion of light\n- **Police radio:** hear the call go out when they come after you"
+    },
+    {
       "version": "1.0.1",
       "title": "The lab update",
       "content": "## Sheru's secret lab\nClimb to the mansion's **top floor** and step into the **power pod** to unlock the web.\n\n![The power pod in Sheru's lab](https://devkixan.com/sheru-bhai-underworld/whats-new/lab.webp)\n\n## Also new\n- **The vault:** open it with Sheru's fingerprint and take the crown\n- **Smarter police:** beat one crew and backup is on its way\n- **Dive into the sea:** explore the sea bed, but watch your air"
