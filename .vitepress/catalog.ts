@@ -95,6 +95,7 @@ export const catalog: CatalogGame[] = [
     tagline: 'Rise through the underworld and run the city.',
     accentColor: '#f5bf46',
     titleColor: '#dfa02b',
+    trailerVideoId: '_wTkEoKWg7o',
     upcoming: true,
   },
   {
