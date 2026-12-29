@@ -90,7 +90,7 @@ export const catalog: CatalogGame[] = [
   },
   {
     id: 'sheru-bhai-underworld',
-    name: 'Sheru Bhai: Open World Sim',
+    name: 'Sheru Bhai\'s Life Simulator',
     prefix: '/sheru-bhai-underworld/',
     tagline: 'Rise through the underworld and run the city.',
     accentColor: '#f5bf46',

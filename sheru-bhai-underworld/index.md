@@ -1,14 +1,14 @@
 ---
-pageTitle: "Sheru Bhai: Open World Sim"
-description: "Sheru Bhai: Open World Sim is a new mobile game from Kixan, coming soon."
-title: "Sheru Bhai: Open World Sim"
+pageTitle: "Sheru Bhai's Life Simulator"
+description: "Sheru Bhai's Life Simulator is a new mobile game from Kixan, coming soon."
+title: "Sheru Bhai's Life Simulator"
 ---
 
 <div class="prose">
 
 ## Coming soon
 
-Sheru Bhai: Open World Sim is in development for Android and iOS. Store links will appear here when the game is released.
+Sheru Bhai's Life Simulator is in development for Android and iOS. Store links will appear here when the game is released.
 
 ## Need help?
 
