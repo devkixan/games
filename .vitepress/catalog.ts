@@ -93,10 +93,14 @@ export const catalog: CatalogGame[] = [
     name: 'Sheru Bhai\'s Life Simulator',
     prefix: '/sheru-bhai-underworld/',
     tagline: 'Rise through the underworld and run the city.',
+    icon: '/sheru-bhai-underworld/app-icon.png',
     accentColor: '#f5bf46',
     titleColor: '#dfa02b',
     trailerVideoId: '_wTkEoKWg7o',
-    upcoming: true,
+    android: {
+      packageId: 'com.kixan.sherubhai.underworld',
+      storeUrl: 'https://play.google.com/store/apps/details?id=com.kixan.sherubhai.underworld',
+    },
   },
   {
     id: 'ar-battleground',

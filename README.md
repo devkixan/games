@@ -48,7 +48,7 @@ recheck them against the release build.
 
 ### Sheru Bhai's Life Simulator
 
-Upcoming (hidden from the home page, navigation and games API). The privacy
+Released on Google Play; the iOS version is in development. The privacy
 policy and terms describe the planned release (AdMob banner and rewarded ads,
 local coin balance, 18+ audience); recheck them against the release build.
 

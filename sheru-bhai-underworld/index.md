@@ -1,14 +1,14 @@
 ---
 pageTitle: "Sheru Bhai's Life Simulator"
-description: "Sheru Bhai's Life Simulator is a new mobile game from Kixan, coming soon."
+description: "Sheru Bhai's Life Simulator is a 3D open-world simulation game from Kixan, available on Google Play."
 title: "Sheru Bhai's Life Simulator"
 ---
 
 <div class="prose">
 
-## Coming soon
+## Out now on Android
 
-Sheru Bhai's Life Simulator is in development for Android and iOS. Store links will appear here when the game is released.
+Sheru Bhai's Life Simulator is available on [Google Play](https://play.google.com/store/apps/details?id=com.kixan.sherubhai.underworld). The iOS version is in development, and its App Store link will appear here when it is released.
 
 ## Need help?
 
