@@ -20,6 +20,8 @@ export interface CatalogGame {
   ios?: { bundleId: string; storeUrl?: string }
   /** In development: has its own pages but stays off the home page, studio nav and games API. */
   upcoming?: boolean
+  /** For players aged 18+: stays on the site but off the games API, so other games don't promote it. */
+  adultsOnly?: boolean
 }
 
 export const studio = {
@@ -101,6 +103,7 @@ export const catalog: CatalogGame[] = [
       packageId: 'com.kixan.sherubhai.underworld',
       storeUrl: 'https://play.google.com/store/apps/details?id=com.kixan.sherubhai.underworld',
     },
+    adultsOnly: true,
   },
   {
     id: 'ar-battleground',
@@ -128,7 +131,7 @@ export function gamesApi(url: (path: string) => string) {
   return {
     version: 1,
     studio: { name: studio.name, logo: url(studio.logo), website: url('/'), youtube: studio.youtube },
-    games: catalog.filter((game) => !game.upcoming).map((game) => ({
+    games: catalog.filter((game) => !game.upcoming && !game.adultsOnly).map((game) => ({
       id: game.id,
       name: game.name,
       text: game.tagline,

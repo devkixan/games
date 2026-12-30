@@ -48,7 +48,8 @@ recheck them against the release build.
 
 ### Sheru Bhai's Life Simulator
 
-Released on Google Play; the iOS version is in development. The privacy
+Released on Google Play; the iOS version is in development. Kept out of the
+games API (`adultsOnly`) so games for younger players don't promote it. The privacy
 policy and terms describe the planned release (AdMob banner and rewarded ads,
 local coin balance, 18+ audience); recheck them against the release build.
 
