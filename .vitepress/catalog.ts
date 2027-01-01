@@ -92,12 +92,12 @@ export const catalog: CatalogGame[] = [
   },
   {
     id: 'sheru-bhai-underworld',
-    name: 'Sheru Bhai\'s Life Simulator',
+    name: 'The Sheru Bhai Life Simulator',
     prefix: '/sheru-bhai-underworld/',
-    tagline: 'Rise through the underworld and run the city.',
+    tagline: 'Experience life as Sheru Bhai in a 3D open world.',
     icon: '/sheru-bhai-underworld/app-icon.png',
-    accentColor: '#f5bf46',
-    titleColor: '#dfa02b',
+    accentColor: '#e6c176',
+    titleColor: '#c49955',
     trailerVideoId: '_wTkEoKWg7o',
     android: {
       packageId: 'com.kixan.sherubhai.underworld',

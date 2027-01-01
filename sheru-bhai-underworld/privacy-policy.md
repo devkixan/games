@@ -1,16 +1,16 @@
 ---
 pageTitle: Privacy policy
-description: "How Sheru Bhai's Life Simulator handles your information."
-title: "Privacy policy | Sheru Bhai's Life Simulator"
+description: "How The Sheru Bhai Life Simulator handles your information."
+title: "Privacy policy | The Sheru Bhai Life Simulator"
 ---
 
 <div class="prose">
 
-**Last revised:** December 29, 2026
+**Last revised:** January 1, 2027
 
 ## About this policy
 
-This policy explains how Kixan (“we”, “us” or “our”) handles information in Sheru Bhai's Life Simulator (the “game”) and when you contact us. It covers the Android and iOS apps. You can reach us through our [contact page](contact.html).
+This policy explains how Kixan (“we”, “us” or “our”) handles information in The Sheru Bhai Life Simulator (the “game”) and when you contact us. It covers the Android and iOS apps. You can reach us through our [contact page](contact.html).
 
 You do not need an account to play. The game does not ask for your real name, email address, phone number, precise location or payment details.
 
@@ -90,7 +90,7 @@ Depending on where you live, you may have rights to request access to, correctio
 
 ## Age requirement
 
-Sheru Bhai's Life Simulator is intended for players aged 18 and over and is not directed to children or teenagers. The game does not ask for or verify your age.
+The Sheru Bhai Life Simulator is intended for players aged 18 and over and is not directed to children or teenagers. The game does not ask for or verify your age.
 
 App stores also show content ratings, which can differ by country or region. Those ratings describe the game's content. They do not mean that the game is intended for children or teenagers, and a lower store rating does not change our age requirement. Our [terms of use](terms-of-use.html) describe the game's content.
 

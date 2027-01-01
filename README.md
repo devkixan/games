@@ -46,7 +46,7 @@ recheck them against the release build.
 - [Terms of use](sheru-bhai-royal-heist/terms-of-use.md) — `/sheru-bhai-royal-heist/terms-of-use.html`
 - [Contact](sheru-bhai-royal-heist/contact.md) — `/sheru-bhai-royal-heist/contact.html`
 
-### Sheru Bhai's Life Simulator
+### The Sheru Bhai Life Simulator
 
 Released on Google Play; the iOS version is in development. Kept out of the
 games API (`adultsOnly`) so games for younger players don't promote it. The privacy
@@ -158,7 +158,7 @@ default copy if the message or any field is missing or empty.
 ## What's new API
 
 `public/api/whats-new/<game>.json` lists what each version brought, served at
-`/api/whats-new/<game>.json`. Sheru Bhai's Life Simulator reads it once per launch and
+`/api/whats-new/<game>.json`. The Sheru Bhai Life Simulator reads it once per launch and
 shows it under Settings > What's new. To announce an update, add a release:
 
 ```json
